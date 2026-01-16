@@ -1,0 +1,46 @@
+/* background */
+.root {
+    -fx-background-color : #fff1f6;
+    -fx-font-family: "segoe UI", "Poppins", sans-serif;
+}
+
+/* Label */
+.label {
+    -fx-font-size: 13px;
+    -fx-font-weight: 600;
+    -fx-text-fill: #7a1f4a;
+}
+
+/* TextField */
+.text-field {
+    -fx-pref-width: 240;
+    -fx-pref-height: 32;
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-border-color: #f2a7c6;
+    -fx-background-color: white;
+    -fx-padding: 0 10;
+    -fx-font-size: 13px;
+}
+
+/* Fokus TextField */
+.text-field:focused {
+    -fx-border-color: #e75480;
+    -fx-border-width: 1.5;
+}
+
+/* Button */
+.button {
+    -fx-background-color: #f4a6c1;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 20;
+    -fx-padding: 8 30;
+    -fx-cursor: hand;
+}
+
+/* Hover Button */
+.button:hover {
+    -fx-background-color: #e75480;
+}
